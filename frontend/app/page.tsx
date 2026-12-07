@@ -1,6 +1,7 @@
 import type { CSSProperties } from "react";
 import ContactForm from "./components/ContactForm";
 import Portfolio from "./components/Portfolio";
+import Pricing from "./components/Pricing";
 import Reveal from "./components/Reveal";
 import Year from "./components/Year";
 import { AGENTS, CATEGORIES, CONTACT, INDUSTRIES, ORBIT, type CategoryId } from "./data/agents";
@@ -58,7 +59,7 @@ export default function Home() {
           <nav className="links" aria-label="Main">
             <a href="#agents">Agents</a>
             <a href="#how">How we deliver</a>
-            <a href="#industries">Industries</a>
+            <a href="#pricing">Pricing</a>
             <a href="#contact">Contact</a>
           </nav>
           <a className="btn" href="#contact">
@@ -70,12 +71,12 @@ export default function Home() {
       <section className="hero" id="top">
         <div className="wrap">
           <div>
-            <p className="kicker">Ready-made AI agents, tailored to how your business works</p>
+            <p className="kicker">AI automation and ready-made AI agents, tailored to your business</p>
             <h1>
               Meet your new <b>AI colleagues.</b>
             </h1>
             <p className="lede">
-              Alpha Devs designs, customises and runs AI agents that take on the repetitive work in sales, service, finance
+              Alpha Devs builds AI automation and AI agents that take on the repetitive work in sales, service, finance
               and operations, so your people can focus on the work only they can do.
             </p>
             <div className="ctas">
@@ -180,6 +181,18 @@ export default function Home() {
         </div>
       </section>
 
+      <section className="sec pricing" id="pricing">
+        <div className="wrap">
+          <div className="head">
+            <h2>
+              Simple, clear <span className="grad-t">packages</span>
+            </h2>
+            <p>One fixed price to get your AI agents and automation live. Not sure which fits? Pick one and we will help you decide.</p>
+          </div>
+          <Pricing />
+        </div>
+      </section>
+
       <section className="contact" id="contact">
         <div className="wrap">
           <div>
@@ -230,7 +243,7 @@ export default function Home() {
           <nav aria-label="Footer">
             <a href="#agents">Agents</a>
             <a href="#how">How we deliver</a>
-            <a href="#industries">Industries</a>
+            <a href="#pricing">Pricing</a>
             <a href="#contact">Contact</a>
           </nav>
           <span>
